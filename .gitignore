@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+
+# YOLOv8 Model Weights (auto-downloaded)
+*.pt
+*.onnx
+
+# Output files
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ultralytics cache
+runs/
+
+# VS Code
+.vscode/
+
+# ZIP files
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
